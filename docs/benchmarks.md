@@ -16,7 +16,7 @@ Requirements:
 
 ## Splits
 
-SkillGit partitions train and each client's validation slice with separate
+FedSkillGit partitions train and each client's validation slice with separate
 seeded non-IID assignments. The validation union is fixed after construction.
 The test file remains sealed during training.
 

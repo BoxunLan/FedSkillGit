@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import re
 
-from skillgit.agents import CommitProposal, Execution
-from skillgit.datasets import Task
-from skillgit.protocol import ExecutionEvidence, GlobalExperience, LocalExperience, build_edit
-from skillgit.skill import SkillDocument
+from fedskillgit.agents import CommitProposal, Execution
+from fedskillgit.datasets import Task
+from fedskillgit.protocol import ExecutionEvidence, GlobalExperience, LocalExperience, build_edit
+from fedskillgit.skill import SkillDocument
 
 _ARITHMETIC = re.compile(r"^\s*(-?\d+)\s*([+\-*])\s*(-?\d+)\s*[?.]?\s*$")
 _TYPE_TO_RULE = {

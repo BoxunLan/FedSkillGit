@@ -32,15 +32,15 @@ private values Q_i
 
 | Module | Responsibility |
 |---|---|
-| `skillgit.skill` | Parse named rules and apply deterministic edits. |
-| `skillgit.protocol` | Immutable commit, experience, disposition, and result records. |
-| `skillgit.privacy` | Sanitization, fail-closed audit, retry policy. |
-| `skillgit.merge` | Semantic deduplication and conflict-safe dispositions. |
-| `skillgit.federation.client` | Local execution, proposal, filtering, and validation. |
-| `skillgit.federation.server` | Experience update, merge, gate, and stopping. |
-| `skillgit.federation.engine` | Participation schedule and checkpointed loop. |
-| `skillgit.backends` | Transport adapters; the shipped real backend uses Chat Completions. |
-| `skillgit.agents` | Prompt-based executor, optimizer, sanitizer, and auditor. |
+| `fedskillgit.skill` | Parse named rules and apply deterministic edits. |
+| `fedskillgit.protocol` | Immutable commit, experience, disposition, and result records. |
+| `fedskillgit.privacy` | Sanitization, fail-closed audit, retry policy. |
+| `fedskillgit.merge` | Semantic deduplication and conflict-safe dispositions. |
+| `fedskillgit.federation.client` | Local execution, proposal, filtering, and validation. |
+| `fedskillgit.federation.server` | Experience update, merge, gate, and stopping. |
+| `fedskillgit.federation.engine` | Participation schedule and checkpointed loop. |
+| `fedskillgit.backends` | Transport adapters; the shipped real backend uses Chat Completions. |
+| `fedskillgit.agents` | Prompt-based executor, optimizer, sanitizer, and auditor. |
 
 ## Data flow
 

@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from skillgit.backends.base import CallableBackend, ModelBackend
-from skillgit.backends.openai_compatible import OpenAICompatibleBackend
-from skillgit.config import BackendSettings
-from skillgit.errors import ConfigurationError
+from fedskillgit.backends.base import CallableBackend, ModelBackend
+from fedskillgit.backends.openai_compatible import OpenAICompatibleBackend
+from fedskillgit.config import BackendSettings
+from fedskillgit.errors import ConfigurationError
 
 
 def build_backend(settings: BackendSettings) -> ModelBackend:

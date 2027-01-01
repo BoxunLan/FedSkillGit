@@ -5,9 +5,9 @@ import json
 import unittest
 import urllib.error
 
-from skillgit.agents import parse_commit_proposal
-from skillgit.backends.base import ChatMessage
-from skillgit.backends.openai_compatible import OpenAICompatibleBackend
+from fedskillgit.agents import parse_commit_proposal
+from fedskillgit.backends.base import ChatMessage
+from fedskillgit.backends.openai_compatible import OpenAICompatibleBackend
 
 
 class BackendTests(unittest.TestCase):

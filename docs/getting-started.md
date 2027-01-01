@@ -10,15 +10,15 @@
 ## Install from a source checkout
 
 ```bash
-git clone https://github.com/BoxunLan/SkillGit.git
-cd SkillGit
+git clone https://github.com/BoxunLan/FedSkillGit.git
+cd FedSkillGit
 python -m pip install -e .
 ```
 
 ## Run the synthetic protocol
 
 ```bash
-skillgit demo --output-dir outputs/demo
+fedskillgit demo --output-dir outputs/demo
 ```
 
 The deterministic executor initially omits arithmetic rules and answers every
@@ -30,7 +30,7 @@ split.
 ## Evaluate a frozen artifact
 
 ```bash
-skillgit eval \
+fedskillgit eval \
   --config configs/demo.toml \
   --skill outputs/demo/published_skill.md \
   --split test \
@@ -50,17 +50,17 @@ for candidate selection, prompt selection, or stopping.
 6. Run the preflight:
 
 ```bash
-skillgit check-config --config my-run.toml --require-data
+fedskillgit check-config --config my-run.toml --require-data
 ```
 
 Then run training:
 
 ```bash
-skillgit train --config my-run.toml
+fedskillgit train --config my-run.toml
 ```
 
 ## Resume
 
-Re-running the same `skillgit train` command resumes from `state.json`.
+Re-running the same `fedskillgit train` command resumes from `state.json`.
 Configuration identity, including data paths and protocol settings, must match.
 Use a new output directory for a deliberately different experiment.

@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from skillgit.errors import ProtocolError
-from skillgit.protocol import PopulationScore, ValidatorReport
+from fedskillgit.errors import ProtocolError
+from fedskillgit.protocol import PopulationScore, ValidatorReport
 
 
 def aggregate_validation(reports: list[ValidatorReport] | tuple[ValidatorReport, ...]) -> PopulationScore:

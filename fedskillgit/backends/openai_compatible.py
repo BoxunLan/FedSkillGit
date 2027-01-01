@@ -11,8 +11,8 @@ from collections.abc import Callable, Sequence
 from typing import Any
 from urllib.parse import urlparse
 
-from skillgit.backends.base import ChatMessage
-from skillgit.errors import ModelError
+from fedskillgit.backends.base import ChatMessage
+from fedskillgit.errors import ModelError
 
 _ResponseReader = Callable[[urllib.request.Request, float], bytes]
 
@@ -91,7 +91,7 @@ class OpenAICompatibleBackend:
                 "Authorization": f"Bearer {self._api_key}",
                 "Content-Type": "application/json",
                 "Accept": "application/json",
-                "User-Agent": "skillgit/0.1",
+                "User-Agent": "fedskillgit/0.1",
             },
             method="POST",
         )

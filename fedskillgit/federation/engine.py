@@ -2,14 +2,14 @@
 
 from __future__ import annotations
 
-from skillgit.config import RunConfig
-from skillgit.federation.checkpoint import RunStore, TrainingState
-from skillgit.federation.client import FederatedClient
-from skillgit.federation.scheduler import edit_budget, participants_for_round
-from skillgit.federation.server import FederatedServer
-from skillgit.privacy import payload_byte_size
-from skillgit.protocol import GlobalExperience
-from skillgit.skill import SkillDocument
+from fedskillgit.config import RunConfig
+from fedskillgit.federation.checkpoint import RunStore, TrainingState
+from fedskillgit.federation.client import FederatedClient
+from fedskillgit.federation.scheduler import edit_budget, participants_for_round
+from fedskillgit.federation.server import FederatedServer
+from fedskillgit.privacy import payload_byte_size
+from fedskillgit.protocol import GlobalExperience
+from fedskillgit.skill import SkillDocument
 
 
 class FederatedTrainer:

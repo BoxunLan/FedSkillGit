@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from skillgit.errors import ProtocolError
-from skillgit.protocol import (
+from fedskillgit.errors import ProtocolError
+from fedskillgit.protocol import (
     Commit,
     Disposition,
     DispositionRecord,
@@ -13,7 +13,7 @@ from skillgit.protocol import (
     GlobalExperience,
     MergeApplication,
 )
-from skillgit.skill import SkillDocument
+from fedskillgit.skill import SkillDocument
 
 
 @dataclass(frozen=True, slots=True)

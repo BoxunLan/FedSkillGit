@@ -1,7 +1,7 @@
-site_name: SkillGit
+site_name: FedSkillGit
 site_description: Federated skill evolution through versioned semantic commits
-repo_name: BoxunLan/SkillGit
-repo_url: https://github.com/BoxunLan/SkillGit
+repo_name: BoxunLan/FedSkillGit
+repo_url: https://github.com/BoxunLan/FedSkillGit
 edit_uri: edit/main/docs/
 
 theme:
@@ -36,7 +36,7 @@ nav:
   - Security and privacy: security.md
   - Reproducibility: reproducibility.md
   - Benchmarks and evaluators: benchmarks.md
-  - Extending SkillGit: extending.md
+  - Extending FedSkillGit: extending.md
   - Python API: api.md
 
 markdown_extensions:

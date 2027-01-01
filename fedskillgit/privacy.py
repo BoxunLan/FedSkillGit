@@ -6,8 +6,8 @@ import re
 from dataclasses import dataclass
 from typing import Protocol
 
-from skillgit.protocol import Commit, Edit, LocalExperience
-from skillgit.utils import canonical_json, normalize_text
+from fedskillgit.protocol import Commit, Edit, LocalExperience
+from fedskillgit.utils import canonical_json, normalize_text
 
 
 @dataclass(frozen=True, slots=True)

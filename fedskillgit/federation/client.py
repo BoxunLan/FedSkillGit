@@ -1,21 +1,21 @@
-"""A data-owning SkillGit client."""
+"""A data-owning FedSkillGit client."""
 
 from __future__ import annotations
 
 import random
 from dataclasses import dataclass
 
-from skillgit.agents import Executor, Optimizer
-from skillgit.datasets import Task, dataset_hash
-from skillgit.evaluation import Evaluator
-from skillgit.privacy import PrivacyAuditor, PrivacyFilter, Sanitizer
-from skillgit.protocol import (
+from fedskillgit.agents import Executor, Optimizer
+from fedskillgit.datasets import Task, dataset_hash
+from fedskillgit.evaluation import Evaluator
+from fedskillgit.privacy import PrivacyAuditor, PrivacyFilter, Sanitizer
+from fedskillgit.protocol import (
     Commit,
     ExecutionEvidence,
     GlobalExperience,
     ValidatorReport,
 )
-from skillgit.skill import SkillDocument
+from fedskillgit.skill import SkillDocument
 
 
 @dataclass(frozen=True, slots=True)

@@ -5,15 +5,15 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any
 
-from skillgit.federation.client import FederatedClient
-from skillgit.federation.validation import aggregate_validation, should_publish
-from skillgit.merge import DispositionMerger, merge_experience
-from skillgit.protocol import (
+from fedskillgit.federation.client import FederatedClient
+from fedskillgit.federation.validation import aggregate_validation, should_publish
+from fedskillgit.merge import DispositionMerger, merge_experience
+from fedskillgit.protocol import (
     Commit,
     GlobalExperience,
     RoundResult,
 )
-from skillgit.skill import SkillDocument
+from fedskillgit.skill import SkillDocument
 
 
 @dataclass(frozen=True, slots=True)

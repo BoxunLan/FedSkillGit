@@ -3,7 +3,7 @@ requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "skillgit"
+name = "fedskillgit"
 version = "0.1.0"
 description = "Federated skill evolution through versioned semantic commits"
 readme = "README.md"
@@ -11,7 +11,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [
-    {name = "SkillGit contributors"},
+    {name = "FedSkillGit contributors"},
 ]
 keywords = [
     "agent",
@@ -45,18 +45,18 @@ docs = [
 ]
 
 [project.scripts]
-skillgit = "skillgit.cli:main"
+fedskillgit = "fedskillgit.cli:main"
 
 [project.urls]
-Documentation = "https://github.com/BoxunLan/SkillGit/tree/main/docs"
-Issues = "https://github.com/BoxunLan/SkillGit/issues"
-Repository = "https://github.com/BoxunLan/SkillGit"
+Documentation = "https://github.com/BoxunLan/FedSkillGit/tree/main/docs"
+Issues = "https://github.com/BoxunLan/FedSkillGit/issues"
+Repository = "https://github.com/BoxunLan/FedSkillGit"
 
 [tool.setuptools.packages.find]
-include = ["skillgit", "skillgit.*"]
+include = ["fedskillgit", "fedskillgit.*"]
 
 [tool.setuptools.package-data]
-skillgit = ["prompts/*.md", "py.typed"]
+fedskillgit = ["prompts/*.md", "py.typed"]
 
 [tool.pytest.ini_options]
 addopts = "-ra"
@@ -72,7 +72,7 @@ ignore = ["E501"]
 
 [tool.coverage.run]
 branch = true
-source = ["skillgit"]
+source = ["fedskillgit"]
 
 [tool.coverage.report]
 show_missing = true

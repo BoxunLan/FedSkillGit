@@ -13,8 +13,8 @@ try:
 except ModuleNotFoundError:  # Python 3.10
     import tomli as tomllib
 
-from skillgit.errors import ConfigurationError
-from skillgit.utils import redact_mapping
+from fedskillgit.errors import ConfigurationError
+from fedskillgit.utils import redact_mapping
 
 
 @dataclass(frozen=True, slots=True)
@@ -53,7 +53,7 @@ class BackendSettings:
     kind: str = "demo"
     model: str = "demo"
     base_url: str = "https://api.openai.com/v1"
-    api_key_env: str = "SKILLGIT_API_KEY"
+    api_key_env: str = "FEDSKILLGIT_API_KEY"
     timeout_s: float = 60.0
     max_retries: int = 2
     temperature: float = 0.0
@@ -398,7 +398,7 @@ def config_health(config: RunConfig, *, require_data: bool = False) -> dict[str,
                 }
             )
     if require_data:
-        from skillgit.datasets import load_and_validate_splits, partition_non_iid
+        from fedskillgit.datasets import load_and_validate_splits, partition_non_iid
 
         try:
             train, validation, _ = load_and_validate_splits(

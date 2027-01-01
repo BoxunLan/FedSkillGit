@@ -15,7 +15,7 @@ class ChatMessage:
 
 class ModelBackend(Protocol):
     def complete(self, messages: Sequence[ChatMessage], *, role: str) -> str:
-        """Return one text completion for a SkillGit role."""
+        """Return one text completion for a FedSkillGit role."""
 
 
 class CallableBackend:

@@ -8,12 +8,12 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from skillgit import __version__
-from skillgit.config import RunConfig
-from skillgit.errors import ProtocolError, StateError, WorkspaceError
-from skillgit.protocol import GlobalExperience, RoundResult, RunSummary
-from skillgit.skill import SkillDocument
-from skillgit.utils import (
+from fedskillgit import __version__
+from fedskillgit.config import RunConfig
+from fedskillgit.errors import ProtocolError, StateError, WorkspaceError
+from fedskillgit.protocol import GlobalExperience, RoundResult, RunSummary
+from fedskillgit.skill import SkillDocument
+from fedskillgit.utils import (
     append_jsonl,
     read_json,
     sha256_file,
@@ -23,7 +23,7 @@ from skillgit.utils import (
 )
 
 CHECKPOINT_SCHEMA = 1
-PROTOCOL_FORMAT = "skillgit-commit-v1"
+PROTOCOL_FORMAT = "fedskillgit-commit-v1"
 
 
 def config_identity(config: RunConfig) -> str:
@@ -225,6 +225,6 @@ class RunStore:
 
     @staticmethod
     def _atomic_public_text(path: Path, text: str) -> None:
-        from skillgit.utils import atomic_write_text
+        from fedskillgit.utils import atomic_write_text
 
         atomic_write_text(path, text if text.endswith("\n") else text + "\n")

@@ -1,6 +1,6 @@
-# SkillGit
+# FedSkillGit
 
-SkillGit evolves one natural-language skill across data owners without pooling
+FedSkillGit evolves one natural-language skill across data owners without pooling
 raw examples or execution traces. It replaces full-document uploads with
 bounded semantic commits over named rules.
 
@@ -21,7 +21,7 @@ The implementation follows five protocol invariants:
 
 ```bash
 python -m pip install -e .
-skillgit demo --output-dir outputs/demo
+fedskillgit demo --output-dir outputs/demo
 ```
 
 The command creates synthetic inputs inside the output directory, runs the
@@ -45,7 +45,7 @@ results.
 The code implements the client/server roles, rule-level semantic commit,
 two-stage payload privacy filter, global experience, disposition-based merge,
 population validation gate, cosine edit budget, and two-consecutive-rejection
-stopping rule from *SkillGit: Federated Skill Evolution via Version Control*.
+stopping rule from *FedSkillGit: Federated Skill Evolution via Version Control*.
 
 The reference server uses deterministic disposition rules by default. This
 choice makes merges reproducible and prevents a merge model from silently

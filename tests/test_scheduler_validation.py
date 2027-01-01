@@ -2,10 +2,10 @@ from __future__ import annotations
 
 import unittest
 
-from skillgit.errors import ProtocolError
-from skillgit.federation.scheduler import edit_budget, participant_count, participants_for_round
-from skillgit.federation.validation import aggregate_validation, should_publish
-from skillgit.protocol import ValidatorReport
+from fedskillgit.errors import ProtocolError
+from fedskillgit.federation.scheduler import edit_budget, participant_count, participants_for_round
+from fedskillgit.federation.validation import aggregate_validation, should_publish
+from fedskillgit.protocol import ValidatorReport
 
 
 class SchedulerTests(unittest.TestCase):

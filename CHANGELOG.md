@@ -1,16 +1,21 @@
 # Changelog
 
-All notable changes to SkillGit are documented here. The project follows
+All notable changes to FedSkillGit are documented here. The project follows
 [Semantic Versioning](https://semver.org/) and
 [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Changed
+
+- Renamed the project, Python package, distribution, CLI, environment
+  variables, documentation, and repository URLs to FedSkillGit.
+
 ## [0.1.0] - 2026-12-03
 
 ### Added
 
-- First reference implementation of the SkillGit protocol.
+- First reference implementation of the FedSkillGit protocol.
 - Named-rule skills with append, insert-after, and replace operations.
 - Semantic commit identities and deterministic disposition-based merging.
 - Local sanitization and semantic privacy auditing.

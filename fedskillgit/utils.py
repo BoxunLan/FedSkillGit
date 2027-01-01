@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from skillgit.errors import ModelError
+from fedskillgit.errors import ModelError
 
 _SECRET_SUFFIXES = ("api_key", "token", "secret", "password")
 _JSON_FENCE = re.compile(r"```(?:json)?\s*(.*?)```", re.IGNORECASE | re.DOTALL)

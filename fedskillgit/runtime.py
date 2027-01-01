@@ -1,20 +1,20 @@
-"""Composition root for real and offline SkillGit runs."""
+"""Composition root for real and offline FedSkillGit runs."""
 
 from __future__ import annotations
 
 import json
 from dataclasses import dataclass
 
-from skillgit.agents import (
+from fedskillgit.agents import (
     ModelCommitSanitizer,
     ModelExecutor,
     ModelOptimizer,
     ModelPrivacyAuditor,
     ModelPrivateValueExtractor,
 )
-from skillgit.backends.factory import build_backend
-from skillgit.config import RunConfig
-from skillgit.datasets import (
+from fedskillgit.backends.factory import build_backend
+from fedskillgit.config import RunConfig
+from fedskillgit.datasets import (
     Task,
     deterministic_private_values,
     load_and_validate_splits,
@@ -22,15 +22,15 @@ from skillgit.datasets import (
     partition_non_iid,
     private_values_for,
 )
-from skillgit.demo import DemoExecutor, DemoOptimizer
-from skillgit.evaluation import ExactMatchEvaluator
-from skillgit.federation.checkpoint import RunStore
-from skillgit.federation.client import FederatedClient
-from skillgit.federation.engine import FederatedTrainer
-from skillgit.federation.server import FederatedServer
-from skillgit.merge import DispositionMerger
-from skillgit.privacy import LiteralPrivacyAuditor, LiteralSanitizer
-from skillgit.skill import SkillDocument
+from fedskillgit.demo import DemoExecutor, DemoOptimizer
+from fedskillgit.evaluation import ExactMatchEvaluator
+from fedskillgit.federation.checkpoint import RunStore
+from fedskillgit.federation.client import FederatedClient
+from fedskillgit.federation.engine import FederatedTrainer
+from fedskillgit.federation.server import FederatedServer
+from fedskillgit.merge import DispositionMerger
+from fedskillgit.privacy import LiteralPrivacyAuditor, LiteralSanitizer
+from fedskillgit.skill import SkillDocument
 
 
 @dataclass(frozen=True, slots=True)
@@ -56,7 +56,7 @@ def load_training_data(config: RunConfig) -> TrainingData:
     overlap = {task.task_id for task in train} & {task.task_id for task in validation}
     if overlap:
         sample = ", ".join(sorted(overlap)[:5])
-        from skillgit.errors import ConfigurationError
+        from fedskillgit.errors import ConfigurationError
 
         raise ConfigurationError(f"train/validation task ids overlap: {sample}")
     initial_text = config.data.initial_skill.read_text(encoding="utf-8")

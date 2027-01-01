@@ -6,12 +6,12 @@ import json
 from dataclasses import dataclass
 from typing import Protocol
 
-from skillgit.backends.base import ChatMessage, ModelBackend
-from skillgit.datasets import Task
-from skillgit.errors import ModelError, ProtocolError
-from skillgit.privacy import AuditResult
-from skillgit.prompts import render_prompt
-from skillgit.protocol import (
+from fedskillgit.backends.base import ChatMessage, ModelBackend
+from fedskillgit.datasets import Task
+from fedskillgit.errors import ModelError, ProtocolError
+from fedskillgit.privacy import AuditResult
+from fedskillgit.prompts import render_prompt
+from fedskillgit.protocol import (
     Commit,
     Edit,
     ExecutionEvidence,
@@ -19,8 +19,8 @@ from skillgit.protocol import (
     LocalExperience,
     build_edit,
 )
-from skillgit.skill import SkillDocument
-from skillgit.utils import parse_json_object
+from fedskillgit.skill import SkillDocument
+from fedskillgit.utils import parse_json_object
 
 
 @dataclass(frozen=True, slots=True)

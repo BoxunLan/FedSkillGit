@@ -1,4 +1,4 @@
-"""Immutable records exchanged by SkillGit clients and the server."""
+"""Immutable records exchanged by FedSkillGit clients and the server."""
 
 from __future__ import annotations
 
@@ -7,8 +7,8 @@ from dataclasses import dataclass, field
 from enum import Enum
 from typing import Any
 
-from skillgit.errors import ProtocolError
-from skillgit.utils import (
+from fedskillgit.errors import ProtocolError
+from fedskillgit.utils import (
     canonical_json,
     normalize_text,
     require_finite_score,

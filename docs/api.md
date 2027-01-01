@@ -3,8 +3,8 @@
 ## Load a run
 
 ```python
-from skillgit import load_config
-from skillgit.runtime import build_trainer
+from fedskillgit import load_config
+from fedskillgit.runtime import build_trainer
 
 config = load_config("configs/demo.toml")
 state = build_trainer(config).run()
@@ -14,8 +14,8 @@ print(state.current_score, state.document.hash)
 ## Build a commit
 
 ```python
-from skillgit import Commit, LocalExperience, SkillDocument
-from skillgit.protocol import build_edit
+from fedskillgit import Commit, LocalExperience, SkillDocument
+from fedskillgit.protocol import build_edit
 
 document = SkillDocument("## RULE:answer\nOld body.\n")
 edit = build_edit(
@@ -41,7 +41,7 @@ commit.verify()
 ## Merge
 
 ```python
-from skillgit.merge import DispositionMerger
+from fedskillgit.merge import DispositionMerger
 
 application = DispositionMerger().merge(document, [commit])
 print(application.document)
@@ -53,4 +53,4 @@ for record in application.dispositions:
 
 The top-level package exports protocol records, config loading, tasks, and skill
 documents. Federation components are available from
-`skillgit.federation`.
+`fedskillgit.federation`.

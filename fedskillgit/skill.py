@@ -5,9 +5,9 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from skillgit.errors import ProtocolError
-from skillgit.protocol import Edit, EditOperation
-from skillgit.utils import estimate_tokens, sha256_text
+from fedskillgit.errors import ProtocolError
+from fedskillgit.protocol import Edit, EditOperation
+from fedskillgit.utils import estimate_tokens, sha256_text
 
 _RULE_HEADING = re.compile(
     r"^(?P<prefix>\s*##\s+(?:RULE|Rule):\s*)(?P<id>[A-Za-z0-9][A-Za-z0-9_.-]*)\s*$",

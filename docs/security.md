@@ -6,7 +6,7 @@ The server is honest but curious and may correlate sanitized commits over
 rounds. Clients trust their local execution, optimization, sanitization, and
 auditing models. Other clients do not receive individual commits.
 
-SkillGit does not defend against:
+FedSkillGit does not defend against:
 
 - colluding or actively malicious clients;
 - inference from the sequence of accepted revisions;
@@ -34,7 +34,7 @@ or malformed response from either stage blocks upload.
 
 This is payload-level filtering, not differential privacy. Do not describe a
 successful audit as a privacy guarantee. Where a quantitative guarantee is
-required, combine SkillGit with a formal privacy mechanism.
+required, combine FedSkillGit with a formal privacy mechanism.
 
 ## Artifact hygiene
 

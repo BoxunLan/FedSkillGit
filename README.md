@@ -1,12 +1,12 @@
-# SkillGit
+# FedSkillGit
 
 **Federated skill evolution through versioned semantic commits.**
 
-[![CI](https://github.com/BoxunLan/SkillGit/actions/workflows/ci.yml/badge.svg)](https://github.com/BoxunLan/SkillGit/actions/workflows/ci.yml)
+[![CI](https://github.com/BoxunLan/FedSkillGit/actions/workflows/ci.yml/badge.svg)](https://github.com/BoxunLan/FedSkillGit/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-SkillGit evolves one shared natural-language skill across data owners without
+FedSkillGit evolves one shared natural-language skill across data owners without
 pooling raw examples or execution traces. Clients turn local execution evidence
 into bounded rule-level edits, filter the resulting commit locally, and submit
 only provenance-preserving semantic commits. The server deduplicates edits,
@@ -15,13 +15,13 @@ without rewriting client text, and publishes a candidate only after the
 population validates it.
 
 This repository is the reference implementation of
-*SkillGit: Federated Skill Evolution via Version Control*. It is designed for
+*FedSkillGit: Federated Skill Evolution via Version Control*. It is designed for
 protocol research and practical integration: the core has no provider SDK
 dependency, the mock path runs end to end offline, and an OpenAI-compatible
 backend is included for real experiments. Python 3.10 installs the `tomli`
 TOML-parser backport; Python 3.11+ uses the standard library.
 
-> **Research software.** SkillGit reduces payload-level privacy risk but does
+> **Research software.** FedSkillGit reduces payload-level privacy risk but does
 > not provide differential privacy or protection against inference from a
 > sequence of accepted revisions. See [Security and privacy](docs/security.md).
 
@@ -37,7 +37,7 @@ Uploading an evolved document has three problems:
 3. A client's contribution is buried inside a large artifact and is hard to
    attribute.
 
-SkillGit instead exchanges semantic commits. Each commit contains bounded edits
+FedSkillGit instead exchanges semantic commits. Each commit contains bounded edits
 to named rules plus a sanitized local experience summary. A canonical semantic
 hash supports exact deduplication; a separate provenance hash preserves the
 parent version, client, private-slice hash, round, and payload hash.
@@ -77,10 +77,10 @@ The offline demo uses synthetic arithmetic data and deterministic agents. It
 makes no network calls and should complete in a few seconds.
 
 ```bash
-git clone https://github.com/BoxunLan/SkillGit.git
-cd SkillGit
+git clone https://github.com/BoxunLan/FedSkillGit.git
+cd FedSkillGit
 python -m pip install -e .
-skillgit demo
+fedskillgit demo
 ```
 
 Expected output includes a published skill, a global experience document, a
@@ -105,14 +105,14 @@ python -m ruff check .
 
 Copy [`configs/openai-compatible.toml`](configs/openai-compatible.toml), set the
 API key in the named environment variable, and point the three data fields at
-disjoint JSONL splits. SkillGit calls an OpenAI-compatible
+disjoint JSONL splits. FedSkillGit calls an OpenAI-compatible
 `POST /chat/completions` endpoint using only the Python standard library.
 
 ```bash
-export SKILLGIT_API_KEY="..."
-skillgit check-config --config configs/openai-compatible.toml --require-data
-skillgit train --config configs/openai-compatible.toml
-skillgit eval --config configs/openai-compatible.toml \
+export FEDSKILLGIT_API_KEY="..."
+fedskillgit check-config --config configs/openai-compatible.toml --require-data
+fedskillgit train --config configs/openai-compatible.toml
+fedskillgit eval --config configs/openai-compatible.toml \
   --skill outputs/openai-compatible/published_skill.md \
   --split test
 ```
@@ -123,7 +123,7 @@ after freezing the published artifact.
 ## Repository map
 
 ```text
-skillgit/
+fedskillgit/
   agents.py          executor and optimizer roles
   backends/          standard-library model transports
   config.py          strict TOML/JSON configuration
@@ -155,7 +155,7 @@ tests/               hermetic unit and integration tests
 
 ## Scope
 
-SkillGit evolves one shared document for clients working on the same task
+FedSkillGit evolves one shared document for clients working on the same task
 family. It deliberately does not implement per-client skill libraries, formal
 differential privacy, malicious-client defenses, or causal attribution. The
 validation gate requires an automatic score or a stronger human/LLM judging
@@ -164,9 +164,9 @@ procedure.
 ## Citation
 
 ```bibtex
-@inproceedings{skillgit2027,
-  title     = {SkillGit: Federated Skill Evolution via Version Control},
-  author    = {{SkillGit Authors}},
+@inproceedings{fedskillgit2027,
+  title     = {FedSkillGit: Federated Skill Evolution via Version Control},
+  author    = {{FedSkillGit Authors}},
   booktitle = {International Conference on Learning Representations},
   year      = {2027}
 }

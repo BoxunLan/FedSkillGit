@@ -10,7 +10,7 @@ the affected version. Do not include real client data or API keys.
 
 ## Security model
 
-SkillGit assumes:
+FedSkillGit assumes:
 
 - clients trust their local executor, optimizer, sanitizer, and auditor;
 - the server is honest but curious and may correlate commits over time;
@@ -26,7 +26,7 @@ Use a formal privacy mechanism when a quantitative guarantee is required.
 ## Operational guidance
 
 - Keep API keys in environment variables, never configuration files.
-- Run `skillgit check-config --require-data` before a costly run.
+- Run `fedskillgit check-config --require-data` before a costly run.
 - Keep the sealed test split outside the training configuration.
 - Treat JSONL examples and remote model endpoints as untrusted input.
 - Use an isolated working directory for generated artifacts.

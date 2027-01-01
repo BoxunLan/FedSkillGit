@@ -3,9 +3,9 @@ from __future__ import annotations
 import dataclasses
 import unittest
 
-from skillgit.errors import ProtocolError
-from skillgit.protocol import Commit, LocalExperience, build_edit
-from skillgit.skill import SkillDocument
+from fedskillgit.errors import ProtocolError
+from fedskillgit.protocol import Commit, LocalExperience, build_edit
+from fedskillgit.skill import SkillDocument
 
 
 class CommitTests(unittest.TestCase):

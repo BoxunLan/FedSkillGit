@@ -2,7 +2,7 @@
 
 ## Named rules
 
-SkillGit uses an explicit Markdown convention:
+FedSkillGit uses an explicit Markdown convention:
 
 ```markdown
 ## RULE:answer-format

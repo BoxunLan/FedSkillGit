@@ -6,9 +6,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from skillgit.config import load_config
-from skillgit.errors import WorkspaceError
-from skillgit.runtime import build_trainer, evaluate_tasks, load_run_data
+from fedskillgit.config import load_config
+from fedskillgit.errors import WorkspaceError
+from fedskillgit.runtime import build_trainer, evaluate_tasks, load_run_data
 
 ROOT = Path(__file__).resolve().parents[1]
 

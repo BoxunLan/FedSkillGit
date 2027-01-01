@@ -1,1 +1,1 @@
-"""SkillGit test suite."""
+"""FedSkillGit test suite."""

@@ -20,8 +20,8 @@ REQUIRED = [
     "CITATION.cff",
     "pyproject.toml",
     "mkdocs.yml",
-    "skillgit/__init__.py",
-    "skillgit/py.typed",
+    "fedskillgit/__init__.py",
+    "fedskillgit/py.typed",
     "configs/demo.toml",
     "configs/openai-compatible.toml",
     "tests/test_integration.py",
@@ -38,7 +38,7 @@ def _version_from_pyproject() -> str:
 
 def _check_versions(errors: list[str]) -> None:
     sys.path.insert(0, str(ROOT))
-    from skillgit import __version__
+    from fedskillgit import __version__
 
     pyproject_version = _version_from_pyproject()
     citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
@@ -68,7 +68,7 @@ def _check_local_markdown_links(errors: list[str]) -> None:
 
 
 def _check_data(errors: list[str]) -> None:
-    from skillgit.datasets import load_and_validate_splits
+    from fedskillgit.datasets import load_and_validate_splits
 
     try:
         load_and_validate_splits(

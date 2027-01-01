@@ -1,6 +1,6 @@
 # Configuration
 
-SkillGit uses strict TOML. Unknown keys are errors. JSON is also accepted.
+FedSkillGit uses strict TOML. Unknown keys are errors. JSON is also accepted.
 YAML is intentionally not silently interpreted by the dependency-free core.
 
 ## Example
@@ -35,7 +35,7 @@ train_items_per_round = 8
 kind = "openai_compatible"
 model = "MODEL_ID"
 base_url = "https://provider.example/v1"
-api_key_env = "SKILLGIT_API_KEY"
+api_key_env = "FEDSKILLGIT_API_KEY"
 timeout_s = 60
 max_retries = 2
 temperature = 0.0

@@ -8,23 +8,23 @@ import sys
 from collections.abc import Sequence
 from pathlib import Path
 
-from skillgit import __version__
-from skillgit.config import config_health, load_config
-from skillgit.demo_assets import create_demo_config
-from skillgit.errors import SkillGitError
-from skillgit.runtime import (
+from fedskillgit import __version__
+from fedskillgit.config import config_health, load_config
+from fedskillgit.demo_assets import create_demo_config
+from fedskillgit.errors import FedSkillGitError
+from fedskillgit.runtime import (
     build_trainer,
     evaluate_tasks,
     evaluate_validation_union,
     load_run_data,
 )
-from skillgit.skill import SkillDocument
-from skillgit.utils import write_json
+from fedskillgit.skill import SkillDocument
+from fedskillgit.utils import write_json
 
 
 def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="skillgit",
+        prog="fedskillgit",
         description="Federated skill evolution through versioned semantic commits.",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -62,7 +62,7 @@ def _run_train(args: argparse.Namespace) -> int:
     config = load_config(args.config)
     state = build_trainer(config).run()
     print(
-        f"SkillGit {state.status}: rounds={len(state.history)} "
+        f"FedSkillGit {state.status}: rounds={len(state.history)} "
         f"validation={state.current_score:.4f} "
         f"document={state.document.hash[:12]}"
     )
@@ -116,7 +116,7 @@ def _run_demo(args: argparse.Namespace) -> int:
             )
     state = build_trainer(config).run()
     print(
-        f"SkillGit demo {state.status}: rounds={len(state.history)} "
+        f"FedSkillGit demo {state.status}: rounds={len(state.history)} "
         f"validation={state.current_score:.4f} "
         f"document={state.document.hash[:12]}"
     )
@@ -137,8 +137,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         if args.command == "demo":
             return _run_demo(args)
         parser.error(f"unknown command: {args.command}")
-    except (SkillGitError, OSError, ValueError) as exc:
-        print(f"skillgit: error: {exc}", file=sys.stderr)
+    except (FedSkillGitError, OSError, ValueError) as exc:
+        print(f"fedskillgit: error: {exc}", file=sys.stderr)
         return 2
     return 2
 

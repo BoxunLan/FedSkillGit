@@ -1,4 +1,4 @@
-# Contributing to SkillGit
+# Contributing to FedSkillGit
 
 Thank you for helping improve federated skill evolution.
 
@@ -48,8 +48,8 @@ revised with documentation and tests:
 ## Adding a backend
 
 Implement `ModelBackend.complete(messages, role)` in
-`skillgit/backends/base.py`, add a factory branch in
-`skillgit/backends/factory.py`, and keep unit tests network-free through
+`fedskillgit/backends/base.py`, add a factory branch in
+`fedskillgit/backends/factory.py`, and keep unit tests network-free through
 injected request functions or an in-memory backend.
 
 ## Adding a benchmark

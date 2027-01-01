@@ -2,9 +2,9 @@ from __future__ import annotations
 
 import unittest
 
-from skillgit.merge import DispositionMerger
-from skillgit.protocol import Commit, Disposition, LocalExperience, build_edit
-from skillgit.skill import SkillDocument
+from fedskillgit.merge import DispositionMerger
+from fedskillgit.protocol import Commit, Disposition, LocalExperience, build_edit
+from fedskillgit.skill import SkillDocument
 
 
 class MergeTests(unittest.TestCase):

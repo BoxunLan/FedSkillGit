@@ -24,7 +24,7 @@ Every new run writes:
 - `evidence.jsonl`: hash-only event ledger.
 
 The test split is not opened by the training loader. It is used only by the
-explicit `skillgit eval --split test` command after training.
+explicit `fedskillgit eval --split test` command after training.
 
 ## Paper experiments
 

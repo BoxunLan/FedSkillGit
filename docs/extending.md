@@ -1,4 +1,4 @@
-# Extending SkillGit
+# Extending FedSkillGit
 
 ## Custom executor
 

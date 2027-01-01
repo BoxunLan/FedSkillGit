@@ -5,9 +5,9 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from skillgit.config import RunConfig, load_config
-from skillgit.datasets import Task
-from skillgit.utils import atomic_write_text
+from fedskillgit.config import RunConfig, load_config
+from fedskillgit.datasets import Task
+from fedskillgit.utils import atomic_write_text
 
 _SKILL = """# Arithmetic Execution Skill
 

@@ -9,8 +9,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from skillgit.errors import ConfigurationError, ProtocolError
-from skillgit.utils import canonical_json, normalize_text, sha256_value
+from fedskillgit.errors import ConfigurationError, ProtocolError
+from fedskillgit.utils import canonical_json, normalize_text, sha256_value
 
 _PRIVATE_LITERAL = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.:/@-]{5,}")
 _ALLOWED_TASK_KEYS = {"id", "prompt", "expected", "metadata"}

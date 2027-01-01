@@ -2,14 +2,14 @@ from __future__ import annotations
 
 import unittest
 
-from skillgit.privacy import (
+from fedskillgit.privacy import (
     AuditResult,
     LiteralPrivacyAuditor,
     LiteralSanitizer,
     PrivacyFilter,
 )
-from skillgit.protocol import Commit, LocalExperience, build_edit
-from skillgit.skill import SkillDocument
+from fedskillgit.protocol import Commit, LocalExperience, build_edit
+from fedskillgit.skill import SkillDocument
 
 
 class AlwaysFail:

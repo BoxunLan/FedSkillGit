@@ -6,9 +6,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from skillgit.cli import main
-from skillgit.config import load_config
-from skillgit.errors import ConfigurationError
+from fedskillgit.cli import main
+from fedskillgit.config import load_config
+from fedskillgit.errors import ConfigurationError
 
 ROOT = Path(__file__).resolve().parents[1]
 
